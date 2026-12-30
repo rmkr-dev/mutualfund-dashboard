@@ -1,0 +1,41 @@
+# Private data: NAV database, portfolio uploads, settings and logs. Only the top-level data/
+# folder: src/data/ is source code and must be committed. Never commit the private one.
+/data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Broker exports and other spreadsheets, wherever they land. The synthetic test fixtures are the
+# only spreadsheets that belong in the repo.
+*.xlsx
+*.xls
+*.csv
+!test/fixtures/*.xlsx
+!test/fixtures/*.csv
+
+# Secrets: keys, tokens and env files never belong in git
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Claude Code: your personal notes and local-only settings
+CLAUDE.local.md
+.claude/settings.local.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node
+node_modules/
+npm-debug.log*
+*.log

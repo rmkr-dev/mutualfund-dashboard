@@ -1,0 +1,19 @@
+{
+  "name": "mf-compass",
+  "version": "2.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "MF Compass - a local, lightweight Indian mutual fund dashboard with quant + Claude AI return projections, portfolio tracking and tax-free harvest planning.",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "stop": "node scripts/stop.js",
+    "status": "node scripts/status.js",
+    "doctor": "node scripts/doctor.js",
+    "check:public": "node scripts/check-public.js",
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/*.test.js\""
+  }
+}

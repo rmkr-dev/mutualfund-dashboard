@@ -1,0 +1,8 @@
+# Same line endings on every OS: text is stored and checked out with LF, which Node, browsers and
+# today's Windows editors all handle. Spreadsheets and images are binary and never converted.
+* text=auto eol=lf
+*.xlsx binary
+*.xls binary
+*.png binary
+*.jpg binary
+*.ico binary

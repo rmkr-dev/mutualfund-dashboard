@@ -1,0 +1,11 @@
+symbol,isin,trade_date,exchange,segment,series,trade_type,auction,quantity,price,trade_id,order_id,order_execution_time
+Parag Parikh Flexi Cap Fund - Direct Plan - Growth,INF879O01027,2023-01-10,BSE,MF,,buy,false,980.831,50.9772,T1000,O5000,2023-01-10T10:00:00
+UTI Nifty 50 Index Fund - Direct Plan - Growth Option,INF789F01XA0,2023-01-10,BSE,MF,,buy,false,246.511,121.6982,T1001,O5001,2023-01-10T10:00:00
+Nippon India Small Cap Fund - Direct Plan - Growth Plan,INF204K01K15,2023-07-10,BSE,MF,,buy,false,329.063,121.5571,T1002,O5002,2023-07-10T10:00:00
+Parag Parikh Flexi Cap Fund - Direct Plan - Growth,INF879O01027,2024-03-11,BSE,MF,,buy,false,401.947,74.6367,T1003,O5003,2024-03-11T10:00:00
+ICICI Prudential Equity & Debt Fund - Direct Plan - Growth,INF109K01Y07,2024-03-11,BSE,MF,,buy,false,54.308,368.27,T1004,O5004,2024-03-11T10:00:00
+Nippon India Small Cap Fund - Direct Plan - Growth Plan,INF204K01K15,2025-06-10,BSE,MF,,buy,false,130.631,191.3794,T1005,O5005,2025-06-10T10:00:00
+UTI Nifty 50 Index Fund - Direct Plan - Growth Option,INF789F01XA0,2025-06-10,BSE,MF,,sell,false,50,174.3516,T1006,O5006,2025-06-10T10:00:00
+Parag Parikh Flexi Cap Fund - Direct Plan - Growth,INF879O01027,2026-02-10,BSE,MF,,buy,false,212.445,94.1421,T1007,O5007,2026-02-10T10:00:00
+UTI Nifty 50 Index Fund - Direct Plan - Growth Option,INF789F01XA0,2026-11-10,BSE,MF,,buy,false,198.37,176.4383,T1008,O5008,2026-11-10T10:00:00
+ICICI Prudential Equity & Debt Fund - Direct Plan - Growth,INF109K01Y07,2026-12-01,BSE,MF,,sell,false,54.308,469.35,T1009,O5009,2026-12-01T10:00:00
